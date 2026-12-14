@@ -1,0 +1,25 @@
+adm3_pcode,palika,district,pop_total,C1_access_deficit_score,C2_hospital_access_score,C3_vulnerable_people_score,C4_facility_fragility_score,C5_road_dependence_score,priority_score,rank,rank_median_random_w,rank_p5,rank_p95,pct_draws_top5,tier
+#adm3+code,#adm3+name,#adm2+name,#population+total,#indicator+score+access_deficit,#indicator+score+hospital_access,#indicator+score+vulnerable,#indicator+score+fragility,#indicator+score+road_dependence,#indicator+score+priority,#indicator+rank+priority,#indicator+rank+median,#indicator+rank+p5,#indicator+rank+p95,#indicator+pct+top5,#status+priority_tier
+NPL.006.004.006,Barekot,Jajarkot,22681.0,100.0,100.0,70.7,100.0,60.6,88.2,1,1,1,3,100.0,1 - highest priority
+NPL.006.004.004,Junichande,Jajarkot,27019.0,78.6,72.6,66.8,94.6,38.5,71.1,2,3,2,6,93.0,1 - highest priority
+NPL.006.004.003,Nalgad,Jajarkot,31579.0,95.9,43.8,96.2,58.1,35.9,68.3,3,4,2,7,88.0,1 - highest priority
+NPL.006.004.005,Kuse,Jajarkot,25781.0,78.9,81.4,63.7,64.2,18.8,65.2,4,6,3,10,50.0,1 - highest priority
+NPL.006.001.001,Aathabisakot,Rukum West,34878.0,90.2,29.0,100.0,73.6,28.4,65.1,5,4,2,9,74.0,1 - highest priority
+NPL.006.004.001,Chhedagad,Jajarkot,43962.0,67.6,35.9,96.3,43.9,72.2,62.5,6,5,2,6,64.0,1 - highest priority
+NPL.006.002.007,Kalimati,Salyan,23577.0,81.8,28.5,59.6,0.0,27.0,43.5,7,9,7,16,0.0,2 - high
+NPL.006.002.001,Banagad Kupinde,Salyan,40481.0,33.4,22.5,44.2,29.7,91.6,41.0,8,7,3,9,13.0,2 - high
+NPL.006.004.007,Shivalaya,Jajarkot,18761.0,37.4,35.9,20.4,10.1,98.6,38.7,9,8,3,12,13.0,2 - high
+NPL.006.001.005,Banphikot,Rukum West,22081.0,54.5,11.0,36.7,18.9,31.2,31.2,10,11,8,15,0.0,2 - high
+NPL.006.004.002,Bheri Malika,Jajarkot,41386.0,27.1,7.4,37.3,29.1,42.6,26.8,11,12,9,14,0.0,2 - high
+NPL.006.001.004,Sanibheri,Rukum West,18783.0,38.6,17.3,21.0,29.7,26.3,26.6,12,12,9,17,0.0,2 - high
+NPL.006.002.006,Siddha Kumakh,Salyan,15189.0,13.4,10.7,4.0,27.7,75.6,22.3,13,13,9,15,0.0,3 - moderate
+NPL.006.001.006,Tribeni,Rukum West,30866.0,0.0,6.3,0.0,22.3,100.0,19.9,14,14,6,21,5.0,3 - moderate
+NPL.006.002.005,Darma,Salyan,22334.0,3.3,19.7,1.0,22.3,65.0,19.1,15,15,10,19,0.0,3 - moderate
+NPL.006.002.008,Chhatreshwori,Salyan,24074.0,19.1,10.4,13.5,13.5,36.5,17.6,16,16,13,18,0.0,3 - moderate
+NPL.006.002.004,Kumakh,Salyan,27823.0,9.9,21.1,8.3,21.6,24.0,16.3,17,17,13,19,0.0,3 - moderate
+NPL.006.002.009,Tribeni,Salyan,18544.0,15.1,9.3,6.9,14.2,24.9,13.3,18,19,16,20,0.0,3 - moderate
+NPL.006.002.003,Sharada,Salyan,37898.0,7.7,0.0,10.4,10.1,47.9,12.7,19,18,15,23,0.0,3 - moderate
+NPL.006.002.002,Bagachour,Salyan,38572.0,0.0,9.3,1.2,10.1,51.7,11.8,20,19,14,23,0.0,3 - moderate
+NPL.006.001.003,Musikot,Rukum West,29106.0,10.7,0.3,9.5,15.5,21.7,10.2,21,21,17,22,0.0,3 - moderate
+NPL.006.001.002,Chaurjahari,Rukum West,26721.0,3.9,9.6,2.6,13.5,18.7,8.7,22,22,20,23,0.0,3 - moderate
+NPL.006.002.010,Kapurkot,Salyan,20429.0,10.9,5.8,5.4,18.9,0.0,8.1,23,23,18,23,0.0,3 - moderate

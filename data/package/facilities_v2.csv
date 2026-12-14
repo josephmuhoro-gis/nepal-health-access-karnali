@@ -1,0 +1,349 @@
+fac_id,facility_name,hf_type,level,is_service_site,facility_source,position_tier,district,palika,adm3_pcode,lon,lat
+#meta+id,#org+name,#org+type,#org+type+level,#meta+service_site,#meta+source,#meta+position_tier,#adm2+name,#adm3+name,#adm3+code,#geo+lon,#geo+lat
+1,,District Cold Room,admin,0,WHO_2015,A_settlement,Jajarkot,Bheri Malika,NPL.006.004.002,82.19142,28.76698
+2,,Supply Center,admin,0,WHO_2015,A_settlement,Jajarkot,Shivalaya,NPL.006.004.007,81.92539,28.66574
+3,,Supply Center,admin,0,WHO_2015,A_settlement,Jajarkot,Chhedagad,NPL.006.004.001,81.94913,28.75751
+4,,Supply Center,admin,0,WHO_2015,D_isolated,Jajarkot,Junichande,NPL.006.004.004,82.05227,28.9316
+5,,Supply Center,admin,0,WHO_2015,B_edge,Jajarkot,Kuse,NPL.006.004.005,82.18668,28.86982
+6,,DPHO,admin,0,WHO_2015,A_settlement,Jajarkot,Bheri Malika,NPL.006.004.002,82.17292,28.75056
+7,,Primary Health Center,phc,1,WHO_2015,D_isolated,Jajarkot,Junichande,NPL.006.004.004,82.04316,28.92035
+8,,Health Post,health_post,1,WHO_2015,D_isolated,Jajarkot,Nalgad,NPL.006.004.003,82.35796,28.85766
+9,,Health Post,health_post,1,WHO_2015,D_isolated,Jajarkot,Barekot,NPL.006.004.006,82.3609,28.99231
+10,,Health Post,health_post,1,WHO_2015,D_isolated,Jajarkot,Barekot,NPL.006.004.006,82.22234,29.06001
+11,,Health Post,health_post,1,WHO_2015,A_settlement,Jajarkot,Kuse,NPL.006.004.005,82.16334,28.86475
+12,,Health Post,health_post,1,WHO_2015,A_settlement,Jajarkot,Bheri Malika,NPL.006.004.002,82.16519,28.65727
+13,,Health Post,health_post,1,WHO_2015,A_settlement,Jajarkot,Bheri Malika,NPL.006.004.002,82.11065,28.66667
+14,,Health Post,health_post,1,WHO_2015,D_isolated,Jajarkot,Chhedagad,NPL.006.004.001,81.9684,28.75005
+15,,Health Post,health_post,1,WHO_2015,B_edge,Jajarkot,Shivalaya,NPL.006.004.007,81.91744,28.64894
+16,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Jajarkot,Junichande,NPL.006.004.004,81.99934,28.98476
+17,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Jajarkot,Kuse,NPL.006.004.005,82.12515,28.96946
+18,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Jajarkot,Kuse,NPL.006.004.005,82.11019,28.88284
+19,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Jajarkot,Kuse,NPL.006.004.005,82.07143,28.87904
+20,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Jajarkot,Chhedagad,NPL.006.004.001,82.04112,28.85003
+21,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Jajarkot,Junichande,NPL.006.004.004,81.96711,28.88314
+22,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Jajarkot,Junichande,NPL.006.004.004,81.91489,28.82141
+23,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Jajarkot,Chhedagad,NPL.006.004.001,81.95505,28.7767
+24,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Jajarkot,Chhedagad,NPL.006.004.001,82.12082,28.77165
+25,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Jajarkot,Bheri Malika,NPL.006.004.002,82.13937,28.7229
+26,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Jajarkot,Chhedagad,NPL.006.004.001,82.0476,28.71319
+27,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Jajarkot,Chhedagad,NPL.006.004.001,81.90926,28.75107
+28,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Jajarkot,Shivalaya,NPL.006.004.007,81.91617,28.70192
+29,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Jajarkot,Shivalaya,NPL.006.004.007,81.85369,28.72266
+30,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Jajarkot,Nalgad,NPL.006.004.003,82.22237,28.80637
+31,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Jajarkot,Nalgad,NPL.006.004.003,82.24534,28.8582
+32,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Jajarkot,Barekot,NPL.006.004.006,82.23969,28.92256
+33,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Jajarkot,Nalgad,NPL.006.004.003,82.42803,28.96657
+34,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Jajarkot,Barekot,NPL.006.004.006,82.31692,29.07833
+35,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Jajarkot,Nalgad,NPL.006.004.003,82.51296,28.99415
+36,,Sub Center,sub_center,1,WHO_2015,C_offset,Rukum West,Chaurjahari,NPL.006.001.002,82.22712,28.66569
+37,,District Cold Room,admin,0,WHO_2015,A_settlement,Rukum West,Musikot,NPL.006.001.003,82.44322,28.64575
+38,,Supply Center,admin,0,WHO_2015,D_isolated,Rukum West,Aathabisakot,NPL.006.001.001,82.40326,28.82348
+39,,Supply Center,admin,0,WHO_2015,D_isolated,Rukum West,Banphikot,NPL.006.001.005,82.52618,28.72975
+40,,Supply Center,admin,0,WHO_2015,A_settlement,Rukum West,Tribeni,NPL.006.001.006,82.45776,28.56599
+41,,Health Post,health_post,1,WHO_2015,A_settlement,Rukum West,Musikot,NPL.006.001.003,82.44386,28.63109
+42,,Health Post,health_post,1,WHO_2015,C_offset,Rukum West,Tribeni,NPL.006.001.006,82.47235,28.56159
+43,,Health Post,health_post,1,WHO_2015,A_settlement,Rukum West,Aathabisakot,NPL.006.001.001,82.38624,28.80627
+44,,Health Post,health_post,1,WHO_2015,D_isolated,Rukum West,Banphikot,NPL.006.001.005,82.48405,28.72835
+45,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Rukum West,Aathabisakot,NPL.006.001.001,82.56582,28.95842
+46,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Rukum West,Aathabisakot,NPL.006.001.001,82.59146,28.82615
+47,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Rukum West,Banphikot,NPL.006.001.005,82.58571,28.72515
+48,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Rukum West,Banphikot,NPL.006.001.005,82.4433,28.75761
+49,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Rukum West,Aathabisakot,NPL.006.001.001,82.30837,28.74515
+50,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Rukum West,Sanibheri,NPL.006.001.004,82.37964,28.71532
+51,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Rukum West,Sanibheri,NPL.006.001.004,82.33246,28.70293
+52,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Rukum West,Banphikot,NPL.006.001.005,82.44222,28.68026
+53,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Rukum West,Banphikot,NPL.006.001.005,82.44364,28.72435
+54,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Rukum West,Musikot,NPL.006.001.003,82.47089,28.65871
+55,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Rukum West,Musikot,NPL.006.001.003,82.4992,28.61954
+56,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Rukum West,Musikot,NPL.006.001.003,82.50964,28.58269
+57,,Sub Health Post,sub_health_post,1,WHO_2015,B_edge,Rukum West,Musikot,NPL.006.001.003,82.468,28.59696
+58,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Rukum West,Tribeni,NPL.006.001.006,82.43426,28.55668
+59,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Rukum West,Tribeni,NPL.006.001.006,82.414,28.58927
+60,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Rukum West,Tribeni,NPL.006.001.006,82.38803,28.60013
+61,,Sub Health Post,sub_health_post,1,WHO_2015,B_edge,Rukum West,Musikot,NPL.006.001.003,82.39995,28.63185
+62,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Rukum West,Sanibheri,NPL.006.001.004,82.36119,28.63053
+63,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Rukum West,Chaurjahari,NPL.006.001.002,82.31869,28.61341
+64,,Sub Health Post,sub_health_post,1,WHO_2015,B_edge,Rukum West,Chaurjahari,NPL.006.001.002,82.30192,28.6412
+65,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Rukum West,Chaurjahari,NPL.006.001.002,82.24376,28.62743
+66,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Rukum West,Sanibheri,NPL.006.001.004,82.32112,28.65851
+67,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Rukum West,Sanibheri,NPL.006.001.004,82.25635,28.69245
+68,,District Cold Room,admin,0,WHO_2015,B_edge,Salyan,Sharada,NPL.006.002.003,82.17698,28.38507
+69,,Sub Center,sub_center,1,WHO_2015,A_settlement,Salyan,Kalimati,NPL.006.002.007,81.97796,28.32375
+70,,Sub Center,sub_center,1,WHO_2015,C_offset,Salyan,Banagad Kupinde,NPL.006.002.001,82.10435,28.56177
+71,,Sub Center,sub_center,1,WHO_2015,A_settlement,Salyan,Bagachour,NPL.006.002.002,82.29474,28.47602
+72,,DPHO,admin,0,WHO_2015,A_settlement,Salyan,Sharada,NPL.006.002.003,82.16482,28.37368
+73,,Health Post,health_post,1,WHO_2015,C_offset,Salyan,Tribeni,NPL.006.002.009,82.27944,28.28169
+74,,Health Post,health_post,1,WHO_2015,C_offset,Salyan,Sharada,NPL.006.002.003,82.10485,28.35656
+75,,Health Post,health_post,1,WHO_2015,D_isolated,Salyan,Chhatreshwori,NPL.006.002.008,82.28762,28.38944
+76,,Health Post,health_post,1,WHO_2015,D_isolated,Salyan,Bagachour,NPL.006.002.002,82.31187,28.44931
+77,,Health Post,health_post,1,WHO_2015,A_settlement,Salyan,Darma,NPL.006.002.005,82.30885,28.58487
+78,,Health Post,health_post,1,WHO_2015,C_offset,Salyan,Sharada,NPL.006.002.003,82.1527,28.44284
+79,,Health Post,health_post,1,WHO_2015,C_offset,Salyan,Siddha Kumakh,NPL.006.002.006,82.1488,28.50612
+80,,Health Post,health_post,1,WHO_2015,A_settlement,Salyan,Banagad Kupinde,NPL.006.002.001,82.10433,28.54063
+81,,Health Post,health_post,1,WHO_2015,A_settlement,Salyan,Banagad Kupinde,NPL.006.002.001,82.06269,28.49244
+82,,Health Post,health_post,1,WHO_2015,D_isolated,Salyan,Kalimati,NPL.006.002.007,81.95105,28.32452
+83,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Salyan,Banagad Kupinde,NPL.006.002.001,82.04884,28.61788
+84,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Salyan,Kumakh,NPL.006.002.004,82.1393,28.60443
+85,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Salyan,Kumakh,NPL.006.002.004,82.18992,28.61064
+86,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Darma,NPL.006.002.005,82.35892,28.5584
+87,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Darma,NPL.006.002.005,82.28664,28.56824
+88,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Kumakh,NPL.006.002.004,82.24121,28.55784
+89,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Salyan,Kumakh,NPL.006.002.004,82.20228,28.55823
+90,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Salyan,Kumakh,NPL.006.002.004,82.2181,28.51739
+91,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Siddha Kumakh,NPL.006.002.006,82.19612,28.47433
+92,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Siddha Kumakh,NPL.006.002.006,82.23497,28.4528
+93,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Bagachour,NPL.006.002.002,82.3001,28.42247
+94,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Salyan,Chhatreshwori,NPL.006.002.008,82.34136,28.41332
+95,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Bagachour,NPL.006.002.002,82.36158,28.52061
+96,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Bagachour,NPL.006.002.002,82.36182,28.49243
+97,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Bagachour,NPL.006.002.002,82.38966,28.51716
+98,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Banagad Kupinde,NPL.006.002.001,82.06354,28.53827
+99,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Salyan,Banagad Kupinde,NPL.006.002.001,81.99639,28.43981
+100,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Banagad Kupinde,NPL.006.002.001,82.1024,28.43134
+101,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Salyan,Banagad Kupinde,NPL.006.002.001,82.05098,28.38016
+102,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Sharada,NPL.006.002.003,82.1051,28.39444
+103,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Salyan,Sharada,NPL.006.002.003,82.131,28.39449
+104,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Sharada,NPL.006.002.003,82.20058,28.41987
+105,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Sharada,NPL.006.002.003,82.25616,28.40244
+106,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Chhatreshwori,NPL.006.002.008,82.35278,28.35733
+107,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Salyan,Kapurkot,NPL.006.002.010,82.36001,28.3056
+108,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Salyan,Tribeni,NPL.006.002.009,82.31669,28.31733
+109,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Kapurkot,NPL.006.002.010,82.33467,28.27037
+110,,Sub Health Post,sub_health_post,1,WHO_2015,B_edge,Salyan,Kapurkot,NPL.006.002.010,82.40475,28.23751
+111,,Sub Health Post,sub_health_post,1,WHO_2015,A_settlement,Salyan,Kapurkot,NPL.006.002.010,82.3095,28.25453
+112,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Salyan,Tribeni,NPL.006.002.009,82.19388,28.25932
+113,,Sub Health Post,sub_health_post,1,WHO_2015,B_edge,Salyan,Tribeni,NPL.006.002.009,82.17906,28.30108
+114,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Salyan,Chhatreshwori,NPL.006.002.008,82.21242,28.33396
+115,,Sub Health Post,sub_health_post,1,WHO_2015,C_offset,Salyan,Kalimati,NPL.006.002.007,82.1075,28.32054
+116,,Sub Health Post,sub_health_post,1,WHO_2015,D_isolated,Salyan,Kalimati,NPL.006.002.007,82.05484,28.31864
+117,,Hospital,district_hospital,1,OSM_2023_verified_GoogleMaps,verified,Jajarkot,Bheri Malika,NPL.006.004.002,82.21247,28.69542
+118,,Hospital,district_hospital,1,OSM_2023_verified_GoogleMaps,verified,Salyan,Sharada,NPL.006.002.003,82.17236,28.37224
+119,,Hospital,district_hospital,1,OSM_2023_verified_GoogleMaps,verified,Rukum West,Musikot,NPL.006.001.003,82.45257,28.64164
+120,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.90008,28.47798
+121,,Laxmipur,other_service,1,WHO_2015_ring,ring_unscreened,,,,81.59951,28.20749
+122,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.77275,28.0626
+123,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.922,28.18548
+124,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.62061,28.14397
+125,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.6559,28.15417
+126,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.70132,28.32167
+127,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.65284,28.25543
+128,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.71652,28.25615
+129,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.57305,28.19939
+130,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.58716,28.17615
+131,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.03657,28.07506
+132,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.83438,28.24832
+133,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.74572,28.28989
+134,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.70296,28.10752
+135,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.68449,28.11915
+136,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.6519,28.13462
+137,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.67135,28.08337
+138,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.62695,28.11873
+139,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.60782,28.12143
+140,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.80945,28.064
+141,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.88938,28.03438
+142,,Sub Center,sub_center,1,WHO_2015_ring,ring_unscreened,,,,81.62338,28.20755
+143,,Sub Center,sub_center,1,WHO_2015_ring,ring_unscreened,,,,81.74691,28.06249
+144,,Sub Center,sub_center,1,WHO_2015_ring,ring_unscreened,,,,81.97518,28.15483
+145,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.74204,28.04027
+146,,Primary Health Center,phc,1,WHO_2015_ring,ring_unscreened,,,,81.53933,28.21304
+147,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.52892,28.25885
+148,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.56809,28.27031
+149,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.60896,28.27304
+150,,Sub Center,sub_center,1,WHO_2015_ring,ring_unscreened,,,,81.61654,28.85927
+151,,Primary Health Center,phc,1,WHO_2015_ring,ring_unscreened,,,,81.62469,28.86575
+152,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.61649,28.75249
+153,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.67037,28.74866
+154,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.79216,28.80883
+155,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.73877,28.88859
+156,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.83291,28.8948
+157,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.69862,28.95534
+158,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.69114,29.01544
+159,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.77212,28.99862
+160,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.83007,28.96696
+161,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.89972,28.95832
+162,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.86693,28.86141
+163,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.8799,28.79842
+164,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.83324,28.8236
+165,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.81432,28.88635
+166,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.78377,28.86517
+167,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.7681,28.84282
+168,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.77579,28.92573
+169,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.75626,28.94061
+170,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.71566,28.9225
+171,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.67209,28.92426
+172,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.60948,28.83569
+173,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.63595,28.83935
+174,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.64088,28.8778
+175,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.68556,28.89262
+176,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.60966,28.79396
+177,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.59506,28.77077
+178,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.66169,28.81864
+179,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.66301,28.77348
+180,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.61699,28.72818
+181,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.6852,28.70567
+182,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.72562,28.68639
+183,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.80144,28.70846
+184,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.77416,28.74132
+185,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.7443,28.76624
+186,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.75164,28.79696
+187,,,other_service,1,WHO_2015_ring,ring_unscreened,,,,81.70431,28.79598
+188,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.81029,28.7688
+189,,Sub Center,sub_center,1,WHO_2015_ring,ring_unscreened,,,,82.19644,28.13317
+190,,Sub Center,sub_center,1,WHO_2015_ring,ring_unscreened,,,,82.29213,28.21738
+191,,Sub Center,sub_center,1,WHO_2015_ring,ring_unscreened,,,,82.11154,28.13738
+192,,Primary Health Center,phc,1,WHO_2015_ring,ring_unscreened,,,,82.19051,28.11996
+193,,Primary Health Center,phc,1,WHO_2015_ring,ring_unscreened,,,,82.31549,28.20518
+194,,Primary Health Center,phc,1,WHO_2015_ring,ring_unscreened,,,,82.60449,28.0761
+195,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.52591,28.00711
+196,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.24851,28.02378
+197,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.32246,28.0451
+198,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.35673,28.08093
+199,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.22687,28.10824
+200,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.07758,28.13183
+201,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.12009,28.2331
+202,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.19117,28.23563
+203,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.23189,28.21568
+204,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.26156,28.19961
+205,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.1726,28.13878
+206,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.11291,28.09926
+207,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.27329,28.09741
+208,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.26642,28.0619
+209,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.35506,28.18572
+210,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.39753,28.15188
+211,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.46521,28.11994
+212,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.40706,28.06989
+213,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.379,28.04971
+214,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.43459,28.01736
+215,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.42544,27.97751
+216,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.52306,28.12077
+217,,Health Care Center,other_service,1,WHO_2015_ring,ring_unscreened,,,,82.90923,28.89546
+218,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.80924,28.92551
+219,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.60456,29.05223
+220,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.68683,29.05724
+221,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.73235,29.11481
+222,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.82329,28.97271
+223,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.75861,28.99407
+224,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.80946,29.05178
+225,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.69419,29.00838
+226,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.56551,29.03224
+227,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.54841,29.12051
+228,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.47275,29.08525
+229,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.03302,29.17746
+230,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.12885,29.21998
+231,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.21602,29.25685
+232,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.40913,29.20886
+233,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.24835,29.27483
+234,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.18849,29.25981
+235,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.11835,29.30714
+236,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.0903,29.27956
+237,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.05947,29.27199
+238,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.94372,29.20089
+239,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.96128,29.23534
+240,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.08271,29.18919
+241,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.85063,29.17021
+242,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.86229,29.09812
+243,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.71716,29.08844
+244,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.76884,29.06513
+245,,Primary Health Center,phc,1,WHO_2015_ring,ring_unscreened,,,,82.67504,28.17585
+246,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.62865,28.11127
+247,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.63536,28.16659
+248,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.48199,28.44982
+249,,Health Center,other_service,1,WHO_2015_ring,ring_unscreened,,,,82.60435,28.29266
+250,,Primary Health Center,phc,1,WHO_2015_ring,ring_unscreened,,,,82.54475,28.24372
+251,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.63206,28.218
+252,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.65757,28.29017
+253,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.5179,28.49886
+254,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.72872,28.5023
+255,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.38449,28.42053
+256,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.40263,28.35232
+257,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.42653,28.50252
+258,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.45682,28.50522
+259,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.51919,28.53584
+260,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.55357,28.50927
+261,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.61037,28.49181
+262,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.64596,28.4812
+263,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.61844,28.41148
+264,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.54412,28.46279
+265,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.44283,28.41074
+266,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.49369,28.37551
+267,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.55775,28.40951
+268,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.5588,28.3617
+269,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.57504,28.33621
+270,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.50992,28.3282
+271,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.38383,28.3265
+272,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.49538,28.26812
+273,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.55128,28.29178
+274,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.44214,28.2269
+275,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.43632,28.18558
+276,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.53962,28.18479
+277,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.56572,28.17221
+278,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.58224,28.208
+279,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.58237,28.25082
+280,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.68057,28.23717
+281,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.6828,28.27586
+282,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.69138,28.41549
+283,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.72333,28.42406
+284,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.78553,28.48393
+285,,Sub Center,sub_center,1,WHO_2015_ring,ring_unscreened,,,,82.60391,28.61205
+286,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.70788,28.73957
+287,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.7725,28.62415
+288,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.59504,28.59695
+289,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,82.66128,28.55015
+290,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.65329,28.83599
+291,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.85634,28.78953
+292,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.8325,28.66252
+293,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.82207,28.58975
+294,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.738,28.55679
+295,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.70035,28.58301
+296,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.6498,28.62544
+297,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.67515,28.6566
+298,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.60398,28.66017
+299,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.62354,28.72345
+300,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,82.55184,28.55472
+301,,Sub Center,sub_center,1,WHO_2015_ring,ring_unscreened,,,,81.79824,28.64477
+302,,Sub Center,sub_center,1,WHO_2015_ring,ring_unscreened,,,,81.96747,28.56633
+303,,Sub Center,sub_center,1,WHO_2015_ring,ring_unscreened,,,,81.8521,28.42475
+304,,Sub Center,sub_center,1,WHO_2015_ring,ring_unscreened,,,,81.78914,28.51405
+305,,Primary Health Center,phc,1,WHO_2015_ring,ring_unscreened,,,,81.80585,28.61949
+306,,Primary Health Center,phc,1,WHO_2015_ring,ring_unscreened,,,,81.77287,28.48597
+307,,Primary Health Center,phc,1,WHO_2015_ring,ring_unscreened,,,,81.84025,28.4218
+308,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.83102,28.69381
+309,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.73394,28.63532
+310,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.6182,28.62975
+311,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.58068,28.68906
+312,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.62848,28.56327
+313,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.72828,28.54186
+314,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.62864,28.49233
+315,,Health Post,health_post,1,WHO_2015_ring,ring_unscreened,,,,81.94421,28.56327
+316,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.6202,28.67645
+317,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.65952,28.65866
+318,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.69082,28.66352
+319,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.70362,28.5999
+320,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.77566,28.61238
+321,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.87808,28.62114
+322,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.91713,28.63593
+323,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.93935,28.60167
+324,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.98822,28.61196
+325,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.90296,28.56037
+326,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.82338,28.59002
+327,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.80429,28.56025
+328,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.67585,28.4984
+329,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.71486,28.45758
+330,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.79501,28.44253
+331,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.82022,28.51488
+332,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.85714,28.51629
+333,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.88548,28.49679
+334,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.94038,28.52305
+335,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.99269,28.54678
+336,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.97532,28.50862
+337,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.94875,28.43381
+338,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.92229,28.41468
+339,,Sub Health Post,sub_health_post,1,WHO_2015_ring,ring_unscreened,,,,81.95162,28.37342
+340,"Karnali Provincial Hospital, Surkhet",Hospital,referral_hospital,1,Google_Maps_verified,verified,,,,81.60024,28.60415
+341,"Nepalgunj Medical College, Kohalpur",Hospital,referral_hospital,1,Google_Maps_verified,verified,,,,81.67781,28.1984
+342,Dailekh District Hospital,Hospital,referral_hospital,1,Google_Maps_verified,verified,,,,81.70997,28.82705
+343,Rapti Academy of Health Sciences,Hospital,referral_hospital,1,Google_Maps_verified,verified,,,,82.49165,28.03727
+344,"Rapti Provincial Hospital, Bijauri",Hospital,referral_hospital,1,Google_Maps_verified,verified,,,,82.29742,28.1359
+345,Rolpa District Hospital,Hospital,referral_hospital,1,Google_Maps_verified,verified,,,,82.61626,28.32209
+346,Dolpa District Hospital,Hospital,referral_hospital,1,Google_Maps_verified,verified,,,,82.89038,28.95789
+347,Karnali Academy of Health Sciences,Hospital,referral_hospital,1,Google_Maps_verified,verified,,,,82.18284,29.28351

@@ -1,0 +1,8 @@
+# large or regenerable raw data (see DATA_QUALITY.md section 7 to rebuild)
+data/raw/osm_roads_20231101_raw.json
+data/raw/osm_roads_20231101_*.json
+# workspace housekeeping
+_to_delete/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

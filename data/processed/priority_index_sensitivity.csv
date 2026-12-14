@@ -1,0 +1,10 @@
+variant,spearman_vs_baseline,top5_overlap,top5
+equal weights,0.991,4,"Barekot, Junichande, Nalgad, Aathabisakot, Chhedagad"
+percentile-rank scaling,0.967,4,"Barekot, Nalgad, Chhedagad, Junichande, Aathabisakot"
+access only (C1+C2),0.909,5,"Barekot, Kuse, Junichande, Nalgad, Aathabisakot"
+without C1_access_deficit,0.964,4,"Barekot, Junichande, Chhedagad, Kuse, Nalgad"
+without C2_hospital_access,0.98,4,"Barekot, Aathabisakot, Nalgad, Chhedagad, Junichande"
+without C3_vulnerable_people,0.988,5,"Barekot, Junichande, Kuse, Nalgad, Aathabisakot"
+without C4_facility_fragility,0.995,4,"Barekot, Nalgad, Junichande, Chhedagad, Kuse"
+without C5_road_dependence,0.928,5,"Barekot, Junichande, Nalgad, Kuse, Aathabisakot"
+MAP walking surface in C1,0.981,5,"Barekot, Aathabisakot, Junichande, Nalgad, Kuse"

@@ -1,0 +1,108 @@
+fac_id,level,hf_type,position_tier,district,palika,pop_nearest,median_extra_min,newly_beyond_120,person_hours_added,node_shared,rank
+43,health_post,Health Post,A_settlement,Rukum West,Aathabisakot,21324,119,3013,44489,0,1
+32,sub_health_post,Sub Health Post,C_offset,Jajarkot,Barekot,11933,153,2477,25481,0,2
+11,health_post,Health Post,A_settlement,Jajarkot,Kuse,11047,114,4994,22052,0,3
+49,sub_health_post,Sub Health Post,C_offset,Rukum West,Aathabisakot,12825,90,4572,19956,0,4
+20,sub_health_post,Sub Health Post,A_settlement,Jajarkot,Chhedagad,10858,91,1830,16576,0,5
+21,sub_health_post,Sub Health Post,A_settlement,Jajarkot,Junichande,7902,113,2158,16211,0,6
+26,sub_health_post,Sub Health Post,A_settlement,Jajarkot,Chhedagad,11320,59,3667,14956,0,7
+24,sub_health_post,Sub Health Post,D_isolated,Jajarkot,Chhedagad,10067,70,2720,13841,0,8
+13,health_post,Health Post,A_settlement,Jajarkot,Bheri Malika,12145,61,8110,13495,0,9
+22,sub_health_post,Sub Health Post,C_offset,Jajarkot,Junichande,9822,74,4652,13413,0,10
+30,sub_health_post,Sub Health Post,A_settlement,Jajarkot,Nalgad,8419,80,2381,13178,0,11
+117,district_hospital,Hospital,verified,Jajarkot,Bheri Malika,12514,58,5906,12484,0,12
+31,sub_health_post,Sub Health Post,A_settlement,Jajarkot,Nalgad,8223,84,2762,12435,0,13
+85,sub_health_post,Sub Health Post,C_offset,Salyan,Kumakh,14171,47,4416,11443,0,14
+8,health_post,Health Post,D_isolated,Jajarkot,Nalgad,4560,108,704,9767,0,15
+52,sub_health_post,Sub Health Post,A_settlement,Rukum West,Banphikot,10094,36,4707,9611,0,16
+58,sub_health_post,Sub Health Post,A_settlement,Rukum West,Tribeni,10193,49,5952,9413,0,17
+99,sub_health_post,Sub Health Post,C_offset,Salyan,Banagad Kupinde,6261,74,3735,8741,0,18
+14,health_post,Health Post,D_isolated,Jajarkot,Chhedagad,8413,52,3005,8584,0,19
+59,sub_health_post,Sub Health Post,A_settlement,Rukum West,Tribeni,9367,47,4880,8141,0,20
+101,sub_health_post,Sub Health Post,C_offset,Salyan,Banagad Kupinde,6027,74,3370,7975,0,21
+114,sub_health_post,Sub Health Post,C_offset,Salyan,Chhatreshwori,8324,51,5346,7875,0,22
+81,health_post,Health Post,A_settlement,Salyan,Banagad Kupinde,6725,67,3597,7777,0,23
+113,sub_health_post,Sub Health Post,B_edge,Salyan,Tribeni,8224,54,5094,7768,0,24
+71,sub_center,Sub Center,A_settlement,Salyan,Bagachour,9940,44,4227,7629,0,25
+28,sub_health_post,Sub Health Post,C_offset,Jajarkot,Shivalaya,8320,50,4343,7534,0,26
+73,health_post,Health Post,C_offset,Salyan,Tribeni,7734,46,4788,7232,0,27
+118,district_hospital,Hospital,verified,Salyan,Sharada,10616,35,3641,7169,0,28
+27,sub_health_post,Sub Health Post,A_settlement,Jajarkot,Chhedagad,4979,79,3907,6938,0,29
+53,sub_health_post,Sub Health Post,C_offset,Rukum West,Banphikot,6986,54,4371,6845,0,30
+35,sub_health_post,Sub Health Post,D_isolated,Jajarkot,Nalgad,2852,130,327,6756,0,31
+34,sub_health_post,Sub Health Post,D_isolated,Jajarkot,Barekot,2396,159,494,6731,0,32
+91,sub_health_post,Sub Health Post,A_settlement,Salyan,Siddha Kumakh,5547,62,4779,6604,0,33
+86,sub_health_post,Sub Health Post,A_settlement,Salyan,Darma,8738,37,3884,6371,0,34
+87,sub_health_post,Sub Health Post,A_settlement,Salyan,Darma,9285,41,4088,6311,0,35
+110,sub_health_post,Sub Health Post,B_edge,Salyan,Kapurkot,5810,62,3926,6238,0,36
+25,sub_health_post,Sub Health Post,A_settlement,Jajarkot,Bheri Malika,5978,52,3723,6188,0,37
+56,sub_health_post,Sub Health Post,A_settlement,Rukum West,Musikot,5499,59,3966,6021,0,38
+9,health_post,Health Post,D_isolated,Jajarkot,Barekot,2443,123,239,5997,0,39
+95,sub_health_post,Sub Health Post,A_settlement,Salyan,Bagachour,7178,44,2782,5895,0,40
+17,sub_health_post,Sub Health Post,D_isolated,Jajarkot,Kuse,2648,123,721,5884,0,41
+50,sub_health_post,Sub Health Post,A_settlement,Rukum West,Sanibheri,4394,65,1742,5773,0,42
+96,sub_health_post,Sub Health Post,A_settlement,Salyan,Bagachour,7415,40,3154,5730,0,43
+78,health_post,Health Post,C_offset,Salyan,Sharada,5307,55,3995,5509,0,44
+12,health_post,Health Post,A_settlement,Jajarkot,Bheri Malika,6315,44,3493,5433,0,45
+18,sub_health_post,Sub Health Post,D_isolated,Jajarkot,Kuse,4362,71,1720,5367,0,46
+10,health_post,Health Post,D_isolated,Jajarkot,Barekot,1977,136,277,5277,0,47
+44,health_post,Health Post,D_isolated,Rukum West,Banphikot,3712,60,811,5179,0,48
+45,sub_health_post,Sub Health Post,D_isolated,Rukum West,Aathabisakot,1815,144,129,5079,0,49
+33,sub_health_post,Sub Health Post,D_isolated,Jajarkot,Nalgad,1986,126,198,5052,0,50
+106,sub_health_post,Sub Health Post,A_settlement,Salyan,Chhatreshwori,3661,70,2637,4985,0,51
+109,sub_health_post,Sub Health Post,A_settlement,Salyan,Kapurkot,5545,46,3174,4877,0,52
+88,sub_health_post,Sub Health Post,A_settlement,Salyan,Kumakh,6794,34,3370,4856,0,53
+115,sub_health_post,Sub Health Post,C_offset,Salyan,Kalimati,4176,67,2514,4803,0,54
+69,sub_center,Sub Center,A_settlement,Salyan,Kalimati,6816,34,1710,4771,0,55
+36,sub_center,Sub Center,C_offset,Rukum West,Chaurjahari,6911,33,1310,4741,0,56
+90,sub_health_post,Sub Health Post,C_offset,Salyan,Kumakh,4732,59,3439,4726,0,57
+66,sub_health_post,Sub Health Post,A_settlement,Rukum West,Sanibheri,4641,56,2417,4678,0,58
+104,sub_health_post,Sub Health Post,A_settlement,Salyan,Sharada,5916,35,3722,4650,0,59
+65,sub_health_post,Sub Health Post,A_settlement,Rukum West,Chaurjahari,6407,35,2510,4560,0,60
+100,sub_health_post,Sub Health Post,A_settlement,Salyan,Banagad Kupinde,4808,44,2120,4560,0,61
+83,sub_health_post,Sub Health Post,D_isolated,Salyan,Banagad Kupinde,4517,43,1949,4285,0,62
+89,sub_health_post,Sub Health Post,C_offset,Salyan,Kumakh,5088,43,2077,4271,0,63
+16,sub_health_post,Sub Health Post,D_isolated,Jajarkot,Junichande,1346,182,408,4270,0,64
+108,sub_health_post,Sub Health Post,D_isolated,Salyan,Tribeni,4070,59,2470,4236,0,65
+79,health_post,Health Post,C_offset,Salyan,Siddha Kumakh,4146,54,2776,4184,0,66
+42,health_post,Health Post,C_offset,Rukum West,Tribeni,4436,50,2561,3978,0,67
+29,sub_health_post,Sub Health Post,A_settlement,Jajarkot,Shivalaya,3822,50,2455,3829,0,68
+77,health_post,Health Post,A_settlement,Salyan,Darma,6788,28,2009,3752,0,69
+92,sub_health_post,Sub Health Post,A_settlement,Salyan,Siddha Kumakh,4099,44,2851,3725,0,70
+80,health_post,Health Post,A_settlement,Salyan,Banagad Kupinde,4654,40,2079,3573,0,71
+63,sub_health_post,Sub Health Post,A_settlement,Rukum West,Chaurjahari,5175,37,2314,3520,0,72
+75,health_post,Health Post,D_isolated,Salyan,Chhatreshwori,4928,43,2352,3440,0,73
+105,sub_health_post,Sub Health Post,A_settlement,Salyan,Sharada,5588,36,1476,3429,0,74
+57,sub_health_post,Sub Health Post,B_edge,Rukum West,Musikot,4275,40,2030,3401,0,75
+60,sub_health_post,Sub Health Post,A_settlement,Rukum West,Tribeni,4275,39,2284,3378,0,76
+111,sub_health_post,Sub Health Post,A_settlement,Salyan,Kapurkot,3941,46,1950,3256,0,77
+46,sub_health_post,Sub Health Post,D_isolated,Rukum West,Aathabisakot,1079,158,54,3130,0,78
+93,sub_health_post,Sub Health Post,A_settlement,Salyan,Bagachour,5982,28,22,2981,0,79
+23,sub_health_post,Sub Health Post,D_isolated,Jajarkot,Chhedagad,5363,26,1276,2889,0,80
+47,sub_health_post,Sub Health Post,D_isolated,Rukum West,Banphikot,2024,73,217,2861,0,81
+51,sub_health_post,Sub Health Post,D_isolated,Rukum West,Sanibheri,2773,53,1493,2856,0,82
+94,sub_health_post,Sub Health Post,D_isolated,Salyan,Chhatreshwori,4573,33,1360,2842,0,83
+55,sub_health_post,Sub Health Post,C_offset,Rukum West,Musikot,3416,50,1290,2785,0,84
+62,sub_health_post,Sub Health Post,A_settlement,Rukum West,Sanibheri,2941,57,1927,2771,0,85
+70,sub_center,Sub Center,C_offset,Salyan,Banagad Kupinde,4322,35,1318,2756,0,86
+7,phc,Primary Health Center,D_isolated,Jajarkot,Junichande,1675,86,508,2729,0,87
+103,sub_health_post,Sub Health Post,C_offset,Salyan,Sharada,4520,32,1392,2710,0,88
+102,sub_health_post,Sub Health Post,A_settlement,Salyan,Sharada,3283,42,1187,2566,0,89
+41,health_post,Health Post,A_settlement,Rukum West,Musikot,6159,23,414,2434,0,90
+48,sub_health_post,Sub Health Post,D_isolated,Rukum West,Banphikot,2530,36,594,2263,0,91
+84,sub_health_post,Sub Health Post,C_offset,Salyan,Kumakh,2983,42,1357,2249,0,92
+97,sub_health_post,Sub Health Post,A_settlement,Salyan,Bagachour,3811,30,529,2237,0,93
+107,sub_health_post,Sub Health Post,C_offset,Salyan,Kapurkot,2806,42,1351,2163,0,94
+61,sub_health_post,Sub Health Post,B_edge,Rukum West,Musikot,3360,34,1408,2147,0,95
+19,sub_health_post,Sub Health Post,D_isolated,Jajarkot,Kuse,2756,34,830,2123,0,96
+76,health_post,Health Post,D_isolated,Salyan,Bagachour,5557,19,615,1957,0,97
+116,sub_health_post,Sub Health Post,D_isolated,Salyan,Kalimati,1573,62,825,1918,0,98
+74,health_post,Health Post,C_offset,Salyan,Sharada,2858,34,971,1834,0,99
+67,sub_health_post,Sub Health Post,C_offset,Rukum West,Sanibheri,2795,28,893,1657,0,100
+15,health_post,Health Post,B_edge,Jajarkot,Shivalaya,5712,13,642,1609,0,101
+98,sub_health_post,Sub Health Post,A_settlement,Salyan,Banagad Kupinde,1992,41,593,1519,0,102
+64,sub_health_post,Sub Health Post,B_edge,Rukum West,Chaurjahari,2102,43,865,1514,0,103
+112,sub_health_post,Sub Health Post,C_offset,Salyan,Tribeni,2630,32,715,1496,0,104
+54,sub_health_post,Sub Health Post,C_offset,Rukum West,Musikot,951,43,367,717,0,105
+119,district_hospital,Hospital,verified,Rukum West,Musikot,2425,16,8,617,0,106
+82,health_post,Health Post,D_isolated,Salyan,Kalimati,926,31,164,518,0,107

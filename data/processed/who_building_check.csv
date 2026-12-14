@@ -1,0 +1,119 @@
+id,hf_type,palika,vdc,b300,b1000,position_tier
+5851,District Cold Room,Bheri Malika,Khalanga,34,145,A_settlement
+5852,Supply Center,Shivalaya,Sima,14,133,A_settlement
+5853,Supply Center,Chhedagad,Dasera,15,244,A_settlement
+5854,Supply Center,Junichande,Garkhakot,0,5,D_isolated
+5855,Supply Center,Kuse,Dhime,8,74,B_edge
+5856,DPHO,Bheri Malika,Khalanga,14,208,A_settlement
+5857,Hospital,Bheri Malika,Khalanga,1,163,C_offset
+5858,Primary Health Center,Junichande,Garkhakot,0,2,D_isolated
+5859,Health Post,Nalgad,Khagenkot,0,2,D_isolated
+5860,Health Post,Barekot,Sakala,0,0,D_isolated
+5861,Health Post,Barekot,Rokayagaun,0,0,D_isolated
+5862,Health Post,Kuse,Dhime,17,242,A_settlement
+5863,Health Post,Bheri Malika,Jagatipur,15,200,A_settlement
+5864,Health Post,Bheri Malika,Bhoor,21,305,A_settlement
+5865,Health Post,Chhedagad,Dasera,0,7,D_isolated
+5866,Health Post,Shivalaya,Sima,5,142,B_edge
+5867,Sub Health Post,Junichande,Daha,0,1,D_isolated
+5868,Sub Health Post,Kuse,Paink,1,1,D_isolated
+5869,Sub Health Post,Kuse,Archhani,1,5,D_isolated
+5870,Sub Health Post,Kuse,Talegaun,2,5,D_isolated
+5871,Sub Health Post,Chhedagad,Pajaru,14,78,A_settlement
+5872,Sub Health Post,Junichande,Kortrang,10,104,A_settlement
+5873,Sub Health Post,Junichande,Majhakot,3,167,C_offset
+5874,Sub Health Post,Chhedagad,Suwanauli,0,22,D_isolated
+5875,Sub Health Post,Chhedagad,Jhapra,0,41,D_isolated
+5876,Sub Health Post,Bheri Malika,Punama,15,169,A_settlement
+5877,Sub Health Post,Chhedagad,Karkigaun,59,143,A_settlement
+5878,Sub Health Post,Chhedagad,Salma,22,153,A_settlement
+5879,Sub Health Post,Shivalaya,JungaThapachaur,0,125,C_offset
+5880,Sub Health Post,Shivalaya,ThalaRaikar,48,229,A_settlement
+5881,Sub Health Post,Nalgad,Dandagaun,30,154,A_settlement
+5882,Sub Health Post,Nalgad,Lahai,27,163,A_settlement
+5883,Sub Health Post,Barekot,Ramidanda,0,100,C_offset
+5884,Sub Health Post,Nalgad,Ragda,0,0,D_isolated
+5885,Sub Health Post,Barekot,Nayakwada,0,0,D_isolated
+5886,Sub Health Post,Nalgad,Bhagawatitol,0,0,D_isolated
+7764,Sub Center,Chaurjahari,Kotjahari,0,414,C_offset
+7765,District Cold Room,Musikot,MusikotKhalanga,34,503,A_settlement
+7766,Supply Center,Aathabisakot,AathbisKot,0,14,D_isolated
+7767,Supply Center,Banphikot,Baflikot,0,0,D_isolated
+7768,Supply Center,Tribeni,Rugha,25,423,A_settlement
+7772,Health Post,Musikot,MusikotKhalanga,83,711,A_settlement
+7773,Health Post,Tribeni,Rugha,4,262,C_offset
+7774,Health Post,Aathabisakot,AathbisKot,13,502,A_settlement
+7775,Health Post,Banphikot,Baflikot,0,0,D_isolated
+7780,Sub Health Post,Aathabisakot,Gautamkot,0,0,D_isolated
+7781,Sub Health Post,Aathabisakot,Syalagadi,0,0,D_isolated
+7792,Sub Health Post,Banphikot,Pipal,0,0,D_isolated
+7793,Sub Health Post,Banphikot,AathbisDanda,1,1,D_isolated
+7794,Sub Health Post,Aathabisakot,Ghetma,0,257,C_offset
+7795,Sub Health Post,Sanibheri,Duli,77,352,A_settlement
+7796,Sub Health Post,Sanibheri,Garayala,0,7,D_isolated
+7797,Sub Health Post,Banphikot,Jhula,30,339,A_settlement
+7798,Sub Health Post,Banphikot,Magma,0,105,C_offset
+7799,Sub Health Post,Musikot,Syalapakha,1,82,C_offset
+7800,Sub Health Post,Musikot,Sankha,0,132,C_offset
+7802,Sub Health Post,Musikot,Chokhawang,19,215,A_settlement
+7803,Sub Health Post,Musikot,Bhalakacha,5,271,B_edge
+7804,Sub Health Post,Tribeni,Khara,40,490,A_settlement
+7805,Sub Health Post,Tribeni,Muru,19,201,A_settlement
+7806,Sub Health Post,Tribeni,Pyaugha,32,123,A_settlement
+7807,Sub Health Post,Musikot,Chhiwang,5,179,B_edge
+7808,Sub Health Post,Sanibheri,Arma,36,348,A_settlement
+7809,Sub Health Post,Chaurjahari,Nuwakot,16,104,A_settlement
+7810,Sub Health Post,Chaurjahari,Kholagaun,8,144,B_edge
+7811,Sub Health Post,Chaurjahari,Bijayshwari,19,325,A_settlement
+7812,Sub Health Post,Sanibheri,Simli,42,217,A_settlement
+7813,Sub Health Post,Sanibheri,Purtimkanda,1,176,C_offset
+7900,District Cold Room,Sharada,Khalanga,8,78,B_edge
+7901,Sub Center,Kalimati,KalimatiKalche,16,147,A_settlement
+7902,Sub Center,Banagad Kupinde,Mulkhola,1,82,C_offset
+7903,Sub Center,Bagachour,Tharmare,43,283,A_settlement
+7904,DPHO,Sharada,Khalanga,53,774,A_settlement
+7905,Hospital,Sharada,Khalanga,115,783,A_settlement
+7906,Health Post,Tribeni,Phalawang,0,205,C_offset
+7907,Health Post,Sharada,Hiwalcha,0,125,C_offset
+7908,Health Post,Chhatreshwori,Lekhpokhara,2,48,D_isolated
+7909,Health Post,Bagachour,Kotmola,2,30,D_isolated
+7910,Health Post,Darma,Darmakot,43,324,A_settlement
+7911,Health Post,Sharada,Kajeri,0,110,C_offset
+7912,Health Post,Siddha Kumakh,Chadekareni,0,139,C_offset
+7913,Health Post,Banagad Kupinde,Mulkhola,15,145,A_settlement
+7914,Health Post,Banagad Kupinde,Dhanjaripipal,28,203,A_settlement
+7915,Health Post,Kalimati,KalimatiKalche,0,0,D_isolated
+7916,Sub Health Post,Banagad Kupinde,Bame,0,3,D_isolated
+7917,Sub Health Post,Kumakh,Suikot,0,190,C_offset
+7918,Sub Health Post,Kumakh,Kalagaun,0,209,C_offset
+7919,Sub Health Post,Darma,Dhakadam,12,354,A_settlement
+7920,Sub Health Post,Darma,Bhalchaur,14,427,A_settlement
+7921,Sub Health Post,Kumakh,Badagaun,32,307,A_settlement
+7922,Sub Health Post,Kumakh,Marmaparikanda,0,100,C_offset
+7923,Sub Health Post,Kumakh,Jimali,3,199,C_offset
+7924,Sub Health Post,Siddha Kumakh,Siddheswari,59,292,A_settlement
+7925,Sub Health Post,Siddha Kumakh,Bajhkanda,25,137,A_settlement
+7926,Sub Health Post,Bagachour,Pipalneta,15,300,A_settlement
+7927,Sub Health Post,Chhatreshwori,Damachaur,3,34,D_isolated
+7928,Sub Health Post,Bagachour,Shivarath,42,277,A_settlement
+7929,Sub Health Post,Bagachour,Kotbara,40,389,A_settlement
+7930,Sub Health Post,Bagachour,Bafukhola,42,306,A_settlement
+7931,Sub Health Post,Banagad Kupinde,Devsthal,86,120,A_settlement
+7932,Sub Health Post,Banagad Kupinde,Majhkanda,1,146,C_offset
+7933,Sub Health Post,Banagad Kupinde,Kubhindedaha,66,249,A_settlement
+7934,Sub Health Post,Banagad Kupinde,Nigalchula,3,116,C_offset
+7935,Sub Health Post,Sharada,Marke,12,183,A_settlement
+7936,Sub Health Post,Sharada,SaijuwalTakura,0,79,C_offset
+7937,Sub Health Post,Sharada,Dandagoun,60,391,A_settlement
+7938,Sub Health Post,Sharada,Syanikhal,30,154,A_settlement
+7939,Sub Health Post,Chhatreshwori,Korbangjhimpe,21,159,A_settlement
+7940,Sub Health Post,Kapurkot,Sinbang,0,141,C_offset
+7941,Sub Health Post,Tribeni,Tribeni,3,46,D_isolated
+7942,Sub Health Post,Kapurkot,Rim,10,69,A_settlement
+7943,Sub Health Post,Kapurkot,SarpaniGarpa,9,150,B_edge
+7944,Sub Health Post,Kapurkot,Dhanwang,15,211,A_settlement
+7945,Sub Health Post,Tribeni,Kavra,1,116,C_offset
+7946,Sub Health Post,Tribeni,Karagithi,9,193,B_edge
+7947,Sub Health Post,Chhatreshwori,Chhayachhetra,4,121,C_offset
+7948,Sub Health Post,Kalimati,Laxmipur,3,87,C_offset
+7949,Sub Health Post,Kalimati,KalimatiRampur,0,21,D_isolated

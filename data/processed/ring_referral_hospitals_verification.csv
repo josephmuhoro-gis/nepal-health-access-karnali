@@ -1,0 +1,9 @@
+hospital,area,osm_lon,osm_lat,google_lon,google_lat,osm_vs_google_m,km_from_study_area
+"Karnali Provincial Hospital, Surkhet",Surkhet,,,81.6002426,28.6041469,,25.2
+"Nepalgunj Medical College, Kohalpur",Banke,81.6775,28.1989,81.6778097,28.1983955,64.0,14.1
+Dailekh District Hospital,Dailekh,81.7103,28.8272,81.7099734,28.8270527,36.0,15.3
+Rapti Academy of Health Sciences,Dang,82.4912,28.0369,82.4916504,28.0372729,61.0,17.3
+"Rapti Provincial Hospital, Bijauri",Dang,82.2976,28.1359,82.2974222,28.1358954,17.0,9.1
+Rolpa District Hospital,Rolpa,82.6156,28.3224,82.6162649,28.3220856,74.0,19.5
+Dolpa District Hospital,Dolpa,82.8907,28.9575,82.8903849,28.9578935,53.0,19.4
+Karnali Academy of Health Sciences,Jumla,82.183,29.2829,82.1828379,29.2835135,70.0,19.6

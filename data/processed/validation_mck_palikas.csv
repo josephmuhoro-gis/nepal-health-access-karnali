@@ -1,0 +1,4 @@
+palika,district,rank,priority_score,rank_p5,rank_p95,pct_draws_top5,tier,fac_pct_beyond_120,hosp_median_min,exact_test_p_mean_rank,exact_test_p_all_top6
+Barekot,Jajarkot,1,88.2,1,3,100.0,1 - highest priority,83.6,407,0.004,0.0113
+Nalgad,Jajarkot,3,68.3,2,7,88.0,1 - highest priority,80.3,202,0.004,0.0113
+Aathabisakot,Rukum West,5,65.1,2,9,74.0,1 - highest priority,75.8,148,0.004,0.0113
